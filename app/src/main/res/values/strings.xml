@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Match Predictor</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_upload">Upload</string>
+    <string name="nav_research">Research</string>
+    <string name="nav_analysis">Analysis</string>
+    <string name="nav_predictions">Markets</string>
+    <string name="nav_value">Value</string>
+    <string name="nav_performance">Performance</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+</resources>

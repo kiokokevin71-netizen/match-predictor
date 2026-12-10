@@ -1,0 +1,6 @@
+{
+  "name": "Match Predictor",
+  "description": "Quantitative football intelligence, screenshot OCR odds extraction, automated public-web research, Dixon-Coles prediction models, and betting value discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
